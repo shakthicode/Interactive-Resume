@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anuvarshan M - Resume & Interactive Portfolio</title>
+    <meta name="description" content="Resume and portfolio of Anuvarshan M, Electrical and Electronics Engineering undergraduate specializing in Embedded Systems, Power Electronics, and Software Development.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css?v=4">
+</head>
+<body class="dark-theme">
+    <!-- Controls Header -->
+    <header class="app-header no-print">
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-text">ANUVARSHAN.M</span>
+            </div>
+            <nav class="view-selector">
+                <button id="btn-interactive" class="nav-btn active" onclick="setView('interactive')">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i> Interactive
+                </button>
+                <button id="btn-classic" class="nav-btn" onclick="setView('classic')">
+                    <i class="fa-solid fa-file-pdf"></i> Classic Resume (A4)
+                </button>
+            </nav>
+            <div class="header-actions">
+                <button id="theme-toggle" class="action-btn" title="Toggle Theme" onclick="toggleTheme()">
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+                <a id="download-pdf-btn" href="Anuvarshan_M_Resume.pdf" download="Anuvarshan_M_Resume.pdf" class="action-btn primary" title="Download PDF" style="text-decoration: none; display: flex; align-items: center; gap: 8px;">
+                    <i class="fa-solid fa-download"></i> <span>Download PDF</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTAINER -->
+    <main class="main-content">
+        
+        <!-- INTERACTIVE PORTFOLIO VIEW -->
+        <section id="interactive-view" class="view-section active-view">
+            <div class="interactive-layout">
+                <!-- Sidebar Profile -->
+                <aside class="profile-sidebar">
+                    <div class="profile-card glass">
+                        <div class="avatar-container">
+                            <div class="avatar-fallback">AM</div>
+                        </div>
+                        <h1 class="profile-name">Anuvarshan M</h1>
+                        <p class="profile-title">Electrical & Electronics Engineer</p>
+                        <p class="profile-subtitle"><i class="fa-solid fa-location-dot"></i> Salem, Tamil Nadu</p>
+                        
+                        <div class="profile-divider"></div>
+                        
+                        <div class="contact-links">
+                            <a href="mailto:anuvarshanchandru@gmail.com" class="contact-item">
+                                <i class="fa-solid fa-envelope"></i>
+                                <span>anuvarshanchandru@gmail.com</span>
+                            </a>
+                            <a href="tel:+919025544841" class="contact-item">
+                                <i class="fa-solid fa-phone"></i>
+                                <span>+91 9025544841</span>
+                            </a>
+                            <a href="https://linkedin.com/in/anuvarshan06" target="_blank" class="contact-item">
+                                <i class="fa-brands fa-linkedin"></i>
+                                <span>linkedin.com/in/anuvarshan06</span>
+                            </a>
+                            <a href="https://github.com/shakthicode" target="_blank" class="contact-item">
+                                <i class="fa-brands fa-github"></i>
+                                <span>github.com/shakthicode</span>
+                            </a>
+                        </div>
+                        
+                        <div class="profile-divider"></div>
+                        
+                        <div class="languages-section">
+                            <h4 class="sidebar-heading">Languages</h4>
+                            <div class="lang-tags">
+                                <span class="lang-tag">English</span>
+                                <span class="lang-tag">Tamil</span>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Scrollable Content -->
+                <div class="portfolio-details">
+                    <!-- Career Objective -->
+                    <div class="detail-card glass" id="sec-objective">
+                        <h2 class="section-title"><i class="fa-solid fa-bullseye"></i> Career Objective</h2>
+                        <p class="objective-text">
+                            Electrical and Electronics Engineering undergraduate with a strong foundation in <strong>Embedded Systems</strong>, 
+                            <strong>Power Electronics</strong>, <strong>Circuit Design</strong> and <strong>Software Development</strong>. 
+                            Experienced in engineering projects involving <strong>Electric Vehicles</strong>, <strong>Battery Technologies</strong>, 
+                            <strong>Renewable Energy Systems</strong> and <strong>Embedded Platforms</strong>.
+                        </p>
+                    </div>
+
+                    <!-- Technical Skills -->
+                    <div class="detail-card glass" id="sec-skills">
+                        <h2 class="section-title"><i class="fa-solid fa-laptop-code"></i> Technical Skills</h2>
+                        <div class="skills-grid">
+                            <div class="skill-category">
+                                <h3><i class="fa-solid fa-code"></i> Programming</h3>
+                                <div class="skill-tags">
+                                    <span>Java</span>
+                                    <span>Python</span>
+                                    <span>JavaScript</span>
+                                    <span>SQL</span>
+                                </div>
+                            </div>
+                            <div class="skill-category">
+                                <h3><i class="fa-solid fa-gears"></i> Software Engineering</h3>
+                                <div class="skill-tags">
+                                    <span>Object-Oriented Programming</span>
+                                    <span>Data Structures & Algorithms</span>
+                                    <span>Unit Testing</span>
+                                    <span>Git</span>
+                                    <span>GitHub</span>
+                                </div>
+                            </div>
+                            <div class="skill-category">
+                                <h3><i class="fa-solid fa-microchip"></i> Core Electronics</h3>
+                                <div class="skill-tags">
+                                    <span>Embedded Systems</span>
+                                    <span>Circuit Design</span>
+                                    <span>Circuit Analysis</span>
+                                    <span>Power Electronics</span>
+                                    <span>Battery Management Systems</span>
+                                    <span>Renewable Energy Systems</span>
+                                </div>
+                            </div>
+                            <div class="skill-category">
+                                <h3><i class="fa-solid fa-circle-nodes"></i> Embedded Platforms</h3>
+                                <div class="skill-tags">
+                                    <span>Arduino Uno</span>
+                                    <span>ESP32</span>
+                                    <span>Raspberry Pi</span>
+                                    <span>Orange Pi</span>
+                                </div>
+                            </div>
+                            <div class="skill-category">
+                                <h3><i class="fa-solid fa-screwdriver-wrench"></i> Engineering Tools</h3>
+                                <div class="skill-tags">
+                                    <span>MATLAB</span>
+                                    <span>Proteus</span>
+                                    <span>Keil uVision</span>
+                                    <span>SolidWorks</span>
+                                    <span>Wokwi</span>
+                                </div>
+                            </div>
+                            <div class="skill-category">
+                                <h3><i class="fa-solid fa-database"></i> Databases</h3>
+                                <div class="skill-tags">
+                                    <span>SQL Server</span>
+                                    <span>MySQL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projects -->
+                    <div class="detail-card glass" id="sec-projects">
+                        <h2 class="section-title"><i class="fa-solid fa-diagram-project"></i> Engineering Projects</h2>
+                        <div class="projects-timeline">
+                            
+                            <div class="project-item">
+                                <div class="project-header">
+                                    <h3 class="project-name">SAE India EV Four Wheeler Challenge <span class="project-role">Vice-Captain</span></h3>
+                                    <div class="tech-badge-container">
+                                        <span class="tech-badge">MATLAB</span>
+                                        <span class="tech-badge">SolidWorks</span>
+                                        <span class="tech-badge">Battery Management System</span>
+                                        <span class="tech-badge">Circuit Design</span>
+                                    </div>
+                                </div>
+                                <ul class="project-bullets">
+                                    <li>Designed and developed an electric four-wheeler for SAE India.</li>
+                                    <li>Contributed to battery pack design, electrical architecture and system integration.</li>
+                                    <li>Performed simulation and design validation using MATLAB and SolidWorks.</li>
+                                    <li class="highlight-bullet">
+                                        Led the team to secure <strong>3rd Place</strong> in the Southern Section competition.
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="project-item">
+                                <div class="project-header">
+                                    <h3 class="project-name">Multipurpose Battery Pack <span class="project-role">Research & Development</span></h3>
+                                    <div class="tech-badge-container">
+                                        <span class="tech-badge">Battery Management System</span>
+                                        <span class="tech-badge">Power Electronics</span>
+                                    </div>
+                                </div>
+                                <ul class="project-bullets">
+                                    <li>Conducted extensive research before product development.</li>
+                                    <li>Designed a modular battery pack focused on safety and scalability.</li>
+                                    <li>Applied battery management principles for efficient energy storage.</li>
+                                </ul>
+                            </div>
+
+                            <div class="project-item">
+                                <div class="project-header">
+                                    <h3 class="project-name">Hybrid Renewable Energy for Rural Areas</h3>
+                                    <div class="tech-badge-container">
+                                        <span class="tech-badge">Renewable Energy Systems</span>
+                                    </div>
+                                </div>
+                                <ul class="project-bullets">
+                                    <li>Designed a hybrid mini-grid system.</li>
+                                    <li>Reduced transmission losses using renewable energy integration.</li>
+                                </ul>
+                            </div>
+
+                            <div class="project-item">
+                                <div class="project-header">
+                                    <h3 class="project-name">Quick Scope – Controllable Buck Converter</h3>
+                                    <div class="tech-badge-container">
+                                        <span class="tech-badge">Power Electronics</span>
+                                        <span class="tech-badge">MATLAB</span>
+                                    </div>
+                                </div>
+                                <ul class="project-bullets">
+                                    <li>Designed and implemented a controllable buck converter.</li>
+                                    <li>Performed voltage regulation and efficiency analysis.</li>
+                                </ul>
+                            </div>
+
+                            <div class="project-item">
+                                <div class="project-header">
+                                    <h3 class="project-name">Smart Trolley & Billing System</h3>
+                                    <div class="tech-badge-container">
+                                        <span class="tech-badge">Arduino</span>
+                                        <span class="tech-badge">Embedded Systems</span>
+                                    </div>
+                                </div>
+                                <ul class="project-bullets">
+                                    <li>Developed an automated embedded billing system.</li>
+                                    <li>Integrated sensors for smart checkout.</li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Education -->
+                    <div class="detail-card glass" id="sec-education">
+                        <h2 class="section-title"><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+                        <div class="edu-timeline">
+                            
+                            <div class="edu-item">
+                                <div class="edu-header">
+                                    <h3 class="school-name">Knowledge Institute of Technology (KIOT), Salem</h3>
+                                    <span class="edu-date">2024 – Present</span>
+                                </div>
+                                <p class="edu-degree">Bachelor of Engineering – Electrical and Electronics Engineering</p>
+                                <p class="edu-score"><strong>CGPA:</strong> 8.30</p>
+                            </div>
+
+                            <div class="edu-item">
+                                <div class="edu-header">
+                                    <h3 class="school-name">Kongu Polytechnic College</h3>
+                                    <span class="edu-date">2021 – 2024</span>
+                                </div>
+                                <p class="edu-degree">Diploma in Electrical and Electronics Engineering</p>
+                                <p class="edu-score"><strong>Percentage:</strong> 90.04%</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Internships -->
+                    <div class="detail-card glass" id="sec-internships">
+                        <h2 class="section-title"><i class="fa-solid fa-briefcase"></i> Internships</h2>
+                        <div class="intern-list">
+                            <div class="intern-item">
+                                <div class="intern-header">
+                                    <h3 class="intern-title">SQL Database Intern</h3>
+                                    <span class="company-name">Stack Queue Academy</span>
+                                </div>
+                                <p class="intern-desc">Worked on SQL programming, CRUD operations, normalization and query optimization.</p>
+                            </div>
+                            <div class="intern-item">
+                                <div class="intern-header">
+                                    <h3 class="intern-title">Robotic Process Automation Intern</h3>
+                                    <span class="company-name">Stack Queue Academy</span>
+                                </div>
+                                <p class="intern-desc">Implemented workflow automation for repetitive business processes.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Achievements & Certifications -->
+                    <div class="two-column-grid">
+                        <div class="detail-card glass" id="sec-achievements">
+                            <h2 class="section-title"><i class="fa-solid fa-trophy"></i> Leadership & Achievements</h2>
+                            <ul class="styled-list">
+                                <li>Vice-Captain, SAE India Electric Vehicle Team.</li>
+                                <li>Secured <strong>3rd Place</strong> among engineering teams from seven states.</li>
+                                <li>Led technical coordination during EV development.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="detail-card glass" id="sec-certifications">
+                            <h2 class="section-title"><i class="fa-solid fa-certificate"></i> Certifications</h2>
+                            <ul class="styled-list">
+                                <li>SQL Internship Certification</li>
+                                <li>Robotic Process Automation Internship Certification</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CLASSIC A4 PRINT REPLICA VIEW -->
+        <section id="classic-view" class="view-section">
+            <!-- Download current copy banner (hidden on print) -->
+            <div class="classic-download-banner no-print glass" style="margin: 0 auto 30px auto; padding: 15px 24px; display: flex; justify-content: space-between; align-items: center; max-width: 215.9mm; border-radius: 12px;">
+                <div style="display: flex; align-items: center; gap: 14px;">
+                    <i class="fa-solid fa-file-pdf" style="font-size: 1.8rem; color: var(--accent-color);"></i>
+                    <div style="text-align: left;">
+                        <h4 style="margin: 0; font-family: var(--font-heading); font-size: 0.95rem; font-weight: 600; color: var(--text-main);">Download PDF Resume</h4>
+                        <p style="margin: 3px 0 0 0; font-size: 0.75rem; color: var(--text-muted);">Get the verified PDF version of this resume.</p>
+                    </div>
+                </div>
+                <a href="Anuvarshan_M_Resume.pdf" download="Anuvarshan_M_Resume.pdf" class="action-btn primary" style="text-decoration: none; display: flex; align-items: center; gap: 8px; border-radius: 30px; padding: 0 16px; height: 36px; font-family: var(--font-heading); font-size: 0.8rem; font-weight: 600;">
+                    <i class="fa-solid fa-download"></i> <span>Download PDF</span>
+                </a>
+            </div>
+            <div class="classic-paper-container">
+                <!-- Page 1 -->
+                <div class="a4-page" id="page-1">
+                    <header class="classic-header">
+                        <h1 class="classic-name">ANUVARSHAN M</h1>
+                        <p class="classic-contact">
+                            Salem, Tamil Nadu | +91 9025544841 | anuvarshanchandru@gmail.com | linkedin.com/in/anuvarshan06 |<br>
+                            github.com/shakthicode
+                        </p>
+                    </header>
+
+                    <section class="classic-section">
+                        <h2 class="classic-section-title">CAREER OBJECTIVE</h2>
+                        <p class="classic-text">
+                            Electrical and Electronics Engineering undergraduate with a strong foundation in <strong>Embedded Systems</strong>, 
+                            <strong>Power Electronics</strong>, <strong>Circuit Design</strong> and <strong>Software Development</strong>. Experienced in engineering projects 
+                            involving <strong>Electric Vehicles</strong>, <strong>Battery Technologies</strong>, <strong>Renewable Energy Systems</strong> and <strong>Embedded 
+                            Platforms</strong>.
+                        </p>
+                    </section>
+
+                    <section class="classic-section">
+                        <h2 class="classic-section-title">EDUCATION</h2>
+                        
+                        <div class="classic-edu-item">
+                            <div class="classic-row">
+                                <span class="classic-bold">Knowledge Institute of Technology (KIOT), Salem</span>
+                                <span class="classic-right-align">2024 – Present</span>
+                            </div>
+                            <div class="classic-row">
+                                <span>Bachelor of Engineering – Electrical and Electronics Engineering</span>
+                            </div>
+                            <div class="classic-row">
+                                <span><span class="classic-bold">CGPA:</span> 8.30</span>
+                            </div>
+                        </div>
+
+                        <div class="classic-edu-item">
+                            <div class="classic-row">
+                                <span class="classic-bold">Kongu Polytechnic College</span>
+                                <span class="classic-right-align">2021 – 2024</span>
+                            </div>
+                            <div class="classic-row">
+                                <span>Diploma in Electrical and Electronics Engineering</span>
+                            </div>
+                            <div class="classic-row">
+                                <span><span class="classic-bold">Percentage:</span> 90.04%</span>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="classic-section">
+                        <h2 class="classic-section-title">TECHNICAL SKILLS</h2>
+                        <ul class="classic-skills-list">
+                            <li><span class="classic-bold">Programming:</span> Java, Python, JavaScript, SQL</li>
+                            <li><span class="classic-bold">Software Engineering:</span> Object-Oriented Programming, Data Structures & Algorithms, Unit Testing, Git, GitHub</li>
+                            <li><span class="classic-bold">Core Electronics:</span> Embedded Systems, Circuit Design, Circuit Analysis, Power Electronics, Battery Management Systems, Renewable Energy Systems</li>
+                            <li><span class="classic-bold">Embedded Platforms:</span> Arduino Uno, ESP32, Raspberry Pi, Orange Pi</li>
+                            <li><span class="classic-bold">Engineering Tools:</span> MATLAB, Proteus, Keil uVision, SolidWorks, Wokwi</li>
+                            <li><span class="classic-bold">Databases:</span> SQL Server, MySQL</li>
+                        </ul>
+                    </section>
+
+                    <section class="classic-section">
+                        <h2 class="classic-section-title">ENGINEERING PROJECTS</h2>
+                        
+                        <div class="classic-project-item">
+                            <div class="classic-row">
+                                <span class="classic-bold">SAE India EV Four Wheeler Challenge (Vice-Captain)</span>
+                            </div>
+                            <div class="classic-row">
+                                <span class="classic-italic">Technologies: MATLAB, SolidWorks, Battery Management System, Circuit Design</span>
+                            </div>
+                            <ul class="classic-bullets">
+                                <li>Designed and developed an electric four-wheeler for SAE India.</li>
+                                <li>Contributed to battery pack design, electrical architecture and system integration.</li>
+                                <li>Performed simulation and design validation using MATLAB and SolidWorks.</li>
+                                <li>Led the team to secure <strong>3rd Place</strong> in the Southern Section competition.</li>
+                            </ul>
+                        </div>
+
+                        <div class="classic-project-item">
+                            <div class="classic-row">
+                                <span class="classic-bold">Multipurpose Battery Pack (Research & Development)</span>
+                            </div>
+                            <div class="classic-row">
+                                <span class="classic-italic">Technologies: Battery Management System, Power Electronics</span>
+                            </div>
+                            <ul class="classic-bullets">
+                                <li>Conducted extensive research before product development.</li>
+                                <li>Designed a modular battery pack focused on safety and scalability.</li>
+                            </ul>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Page 2 -->
+                <div class="a4-page" id="page-2">
+                    <section class="classic-section" style="margin-top: 0;">
+                        <!-- Project continuation (first bullet from page 2 of source PDF) -->
+                        <ul class="classic-bullets" style="margin-top: 0; margin-bottom: 12px; padding-left: 15px;">
+                            <!-- Handled in HTML to look cohesive, wait, in the original PDF, the "Multipurpose Battery Pack" has 2 bullets on page 1 and 1 bullet on page 2.
+                                 Let's keep the split identical to the original layout so that it is EXACTLY like the PDF.
+                                 To do that, we split the bullets. The first 2 bullets are on page 1, the 3rd bullet is on page 2.
+                                 Let's put the 3rd bullet here inside an un-headed bullet list. -->
+                            <li>Applied battery management principles for efficient energy storage.</li>
+                        </ul>
+
+                        <div class="classic-project-item">
+                            <div class="classic-row">
+                                <span class="classic-bold">Hybrid Renewable Energy for Rural Areas</span>
+                            </div>
+                            <div class="classic-row">
+                                <span class="classic-italic">Technologies: Renewable Energy Systems</span>
+                            </div>
+                            <ul class="classic-bullets">
+                                <li>Designed a hybrid mini-grid system.</li>
+                                <li>Reduced transmission losses using renewable energy integration.</li>
+                            </ul>
+                        </div>
+
+                        <div class="classic-project-item">
+                            <div class="classic-row">
+                                <span class="classic-bold">Quick Scope – Controllable Buck Converter</span>
+                            </div>
+                            <div class="classic-row">
+                                <span class="classic-italic">Technologies: Power Electronics, MATLAB</span>
+                            </div>
+                            <ul class="classic-bullets">
+                                <li>Designed and implemented a controllable buck converter.</li>
+                                <li>Performed voltage regulation and efficiency analysis.</li>
+                            </ul>
+                        </div>
+
+                        <div class="classic-project-item font-adjustment">
+                            <div class="classic-row">
+                                <span class="classic-bold">Smart Trolley & Billing System</span>
+                            </div>
+                            <div class="classic-row">
+                                <span class="classic-italic">Technologies: Arduino, Embedded Systems</span>
+                            </div>
+                            <ul class="classic-bullets">
+                                <li>Developed an automated embedded billing system.</li>
+                                <li>Integrated sensors for smart checkout.</li>
+                            </ul>
+                        </div>
+                    </section>
+
+                    <section class="classic-section">
+                        <h2 class="classic-section-title">LEADERSHIP & ACHIEVEMENTS</h2>
+                        <ul class="classic-bullets">
+                            <li>Vice-Captain, SAE India Electric Vehicle Team.</li>
+                            <li>Secured <span class="classic-bold">3rd Place</span> among engineering teams from seven states.</li>
+                            <li>Led technical coordination during EV development.</li>
+                        </ul>
+                    </section>
+
+                    <section class="classic-section">
+                        <h2 class="classic-section-title">INTERNSHIPS</h2>
+                        
+                        <div class="classic-intern-item">
+                            <div class="classic-row">
+                                <span class="classic-bold">SQL Database Intern</span> — Stack Queue Academy
+                            </div>
+                            <ul class="classic-bullets">
+                                <li>Worked on SQL programming, CRUD operations, normalization and query optimization.</li>
+                            </ul>
+                        </div>
+
+                        <div class="classic-intern-item">
+                            <div class="classic-row">
+                                <span class="classic-bold">Robotic Process Automation Intern</span> — Stack Queue Academy
+                            </div>
+                            <ul class="classic-bullets">
+                                <li>Implemented workflow automation for repetitive business processes.</li>
+                            </ul>
+                        </div>
+                    </section>
+
+                    <section class="classic-section">
+                        <h2 class="classic-section-title">CERTIFICATIONS</h2>
+                        <ul class="classic-bullets">
+                            <li>SQL Internship Certification</li>
+                            <li>Robotic Process Automation Internship Certification</li>
+                        </ul>
+                    </section>
+
+                    <section class="classic-section">
+                        <h2 class="classic-section-title">LANGUAGES</h2>
+                        <p class="classic-text">English • Tamil</p>
+                    </section>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Scripts -->
+    <script src="script.js?v=4"></script>
+</body>
+</html>
